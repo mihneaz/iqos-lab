@@ -1,0 +1,10 @@
+dist/
+node_modules/
+reference/
+.venv/
+docs/
+tools/
+package-lock.json
+src/lib/fixtures/
+*.md
+private/

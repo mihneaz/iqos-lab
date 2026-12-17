@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+@layer components {
+  .btn {
+    @apply rounded-lg border border-zinc-700 bg-zinc-800 px-3 py-2 text-sm sm:py-1.5 text-zinc-100 transition hover:bg-zinc-700 disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-zinc-800;
+  }
+  /* Compact control, same height as the view toggle (h-8). */
+  .ctl {
+    @apply inline-flex h-8 items-center rounded-lg border border-zinc-700 bg-zinc-800 px-2.5 text-xs font-medium whitespace-nowrap text-zinc-200 transition hover:bg-zinc-700 disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-zinc-800;
+  }
+  .btn-primary {
+    @apply border-emerald-600 bg-emerald-600 text-white hover:bg-emerald-500 disabled:hover:bg-emerald-600;
+  }
+}

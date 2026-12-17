@@ -1,0 +1,14 @@
+reference/
+node_modules/
+dist/
+.venv/
+__pycache__/
+.DS_Store
+# raw BLE captures may contain serial numbers; keep local
+docs/captures/
+
+# build-time config: ingest endpoint and token (template: .env.example)
+.env*.local
+
+# private notes; never publish
+private/
